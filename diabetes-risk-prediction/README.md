@@ -121,11 +121,13 @@ The `render.yaml` file in this repository holds the deployment settings.
 3. When the deploy finishes, test the service:
 
 ```bash
-python test_predict.py https://<your-service>.onrender.com
+python test_predict.py https://diabetes-risk-api-jbiy.onrender.com/
 ```
 
 Live URL: `https://<your-service>.onrender.com/docs`
 
-Screenshot of testing the deployed service: `images/cloud_test.png`
+Screenshot of testing the deployed service:
+
+![Cloud deployment test](images/cloud_test.png)
 
 > Note: on the free plan, an instance goes to sleep when it is idle. The first request after that can take about a minute.
